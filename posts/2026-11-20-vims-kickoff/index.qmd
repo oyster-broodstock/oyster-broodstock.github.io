@@ -1,0 +1,52 @@
+---
+title: "Kicking off at VIMS"
+date: "2026-11-20"
+categories: [meetings, priming, phenotyping]
+description: "Researchers met at the Virginia Institute of Marine Science to turn the project plan into a working schedule."
+---
+
+On November 11 and 12, the team behind *Strengthening U.S. Oyster Broodstock Systems: Building Healthier, More Resilient Seed for American Growers* gathered at the Virginia Institute of Marine Science (VIMS) in Gloucester Point, Virginia, for the project's in-person kickoff. It was the first time investigators from the University of Washington, VIMS, Texas A&M University-Corpus Christi, USDA ARS, Oregon State University, and NOAA's Northwest Fisheries Science Center gathered since the award began in September.
+
+![](images/clipboard-1799562811.jpeg)
+
+The goal was to take a five-year plan written for reviewers and turn it into decisions that let three breeding programs, on three coasts, start generating comparable data this winter.
+
+## Priming oysters for a tougher future
+
+A central idea in this project is *environmental priming*: giving broodstock a controlled, sublethal stress so that they and their offspring are better prepared for the heat waves and disease pressure they will meet on farms. Much of the first day went to working out how to do that consistently across sites.
+
+The group settled on a guiding rule for choosing doses: push to the maximum stress the animals can handle **without** mortality. If oysters die during priming, we are selecting, not priming. The working plan pairs two approaches applied ahead of the spring spawn:
+
+-   **Temperature priming**, delivered as short daily warm exposures over several weeks, with the target temperature anchored to historical summer maxima at each site.
+-   **Immune priming** with poly(I:C), a harmless molecule that mimics a viral signal, delivered as a bath shortly before spawning.
+
+Before any of this scales up, VIMS and USDA/ARS will run a pilots in December to test candidate doses and confirm that a simple heat challenge gives a clear readout of whether priming worked.
+
+## Measuring resilience the same way everywhere
+
+Comparing oysters across the Atlantic, Gulf, and Pacific only works if everyone measures them the same way. The team spent a good portion of the meeting on the **resazurin assay**, a fast, plate-based measure of metabolic activity that our group and NOAA collaborators have been developing as an early indicator of how well oysters handle stress.
+
+![](images/clipboard-196032181.jpeg)
+
+Key agreements included a shared assay temperature (with each site pre-testing it first), a single bulk lot of reagent so batches do not introduce noise, and a sampling design that spreads measurements over several weeks with equal numbers from each replicate. A cross-site ring trial, where every lab runs the same standards, is planned to start in early 2027 and repeat about every six months.
+
+Field measurements will be non-lethal (length, width, height, and weight) with survival tracked by bag weight and subsampling, so the same animals can be followed through the season.
+
+## Open data from day one
+
+The team committed to a data approach built for sharing: raw data kept unmanipulated with multiple backups, shared through GitHub, and described with a common data dictionary. Partner farms will be coded by default, and named only if they choose to be. A standardized protocol and data dictionary are due this December, and onboarding materials will help every lab get comfortable with the workflow.
+
+## Keeping growers at the center
+
+This project succeeds only if what we learn changes how seed is produced. Discussion of the review panel's feedback reinforced that adoption is the measure that matters: the team's baseline target is for the priming and phenotyping protocols to be taken up by at least three breeding programs. A Stakeholder Advisory Board will meet twice a year to keep the work grounded in hatchery and farm realities.
+
+## What's next
+
+Over the coming weeks the team will:
+
+-   Run the priming pilots in December
+-   Finalize a shared sample collection and preservation protocol
+-   Release the first version of the cross-site standardization protocol and data dictionary
+-   Set up shared data infrastructure and onboarding guides
+-   Convene the Stakeholder Advisory Board
+-   Begin broodstock conditioning in January ahead of an early-April spawn
